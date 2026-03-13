@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TaskMaster</string>
+    <string name="label_tasks">Tareas</string>
+    <string name="label_login">Iniciar sesión</string>
+    <string name="label_register">Registro</string>
+    <string name="action_logout">Cerrar sesión</string>
+    <string name="hint_email">Correo electrónico</string>
+    <string name="hint_password">Contraseña</string>
+    <string name="hint_name">Nombre completo</string>
+    <string name="hint_title">Título</string>
+    <string name="hint_description">Descripción</string>
+    <string name="hint_category">Categoría</string>
+    <string name="btn_login">Iniciar sesión</string>
+    <string name="btn_register">Registrarse</string>
+    <string name="btn_save">Guardar tarea</string>
+    <string name="go_to_register">¿No tienes cuenta? Regístrate</string>
+    <string name="go_to_login">¿Ya tienes cuenta? Inicia sesión</string>
+    <string name="empty_tasks">Sin tareas aún</string>
+    <string name="empty_tasks_hint">Toca + para agregar una nueva</string>
+    <string name="priority_low">Baja</string>
+    <string name="priority_medium">Media</string>
+    <string name="priority_high">Alta</string>
+    <string name="content_desc_add">Nueva tarea</string>
+    <string name="content_desc_complete">Completar tarea</string>
+    <string name="content_desc_delete">Eliminar tarea</string>
+    <string name="confirm_delete_title">Eliminar tarea</string>
+    <string name="confirm_delete_btn">Eliminar</string>
+    <string name="cancel">Cancelar</string>
+</resources>
